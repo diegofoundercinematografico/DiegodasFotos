@@ -5,11 +5,17 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>Diego Macêdo | Primal Branding &amp; Founder-Led Growth no audiovisual</title>
   <meta name="description" content="Resolvemos o núcleo de um posicionamento com rigor técnico e direção autoral em Porto Velho — visão de founder para founder, estruturada para autoridade e retorno em tráfego pago.">
+  <meta name="keywords" content="Diego Macêdo, Primal Branding, Founder-Led Growth, audiovisual, direção autoral, tráfego pago, Porto Velho, Rondônia">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <link rel="canonical" href="https://diegomacedo.vercel.app">
   <meta property="og:title" content="Diego Macêdo | Primal Branding &amp; Founder-Led Growth no audiovisual">
   <meta property="og:description" content="Resolvemos o núcleo de um posicionamento com rigor técnico e direção autoral em Porto Velho — visão de founder para founder, estruturada para autoridade e retorno em tráfego pago.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Diego Macêdo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Diego Macêdo | Primal Branding &amp; Founder-Led Growth no audiovisual">
+  <meta name="twitter:description" content="Direção autoral, Primal Branding e ativos visuais estruturados para autoridade e retorno em tráfego pago em Porto Velho.">
   <meta name="theme-color" content="#000000">
 
   <!-- Tipografia editorial: Fraunces para títulos e Inter para corpo e interface -->
@@ -498,16 +504,67 @@
     }
   </style>
 
-  <!-- Schema.org ProfessionalService -->
+  <!-- Arquitetura Semântica (SEO + GEO + AEO) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Diego Macêdo",
-    "description": "Resolvemos o núcleo de um posicionamento com rigor técnico e direção autoral em Porto Velho — visão de founder para founder, estruturada para autoridade e retorno em tráfego pago.",
-    "areaServed": "Porto Velho, Rondônia",
-    "telephone": "+5569993852651",
-    "url": "https://diegomacedo.vercel.app"
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://diegomacedo.vercel.app#organization",
+        "name": "Diego Macêdo",
+        "description": "Resolvemos o núcleo de um posicionamento com rigor técnico e direção autoral em Porto Velho — visão de founder para founder, estruturada para autoridade e retorno em tráfego pago.",
+        "areaServed": {
+          "@type": "City",
+          "name": "Porto Velho",
+          "containedInPlace": {
+            "@type": "State",
+            "name": "Rondônia",
+            "addressCountry": "BR"
+          }
+        },
+        "telephone": "+5569993852651",
+        "url": "https://diegomacedo.vercel.app",
+        "knowsAbout": [
+          "Primal Branding",
+          "Founder-Led Growth no audiovisual",
+          "Direção autoral e assinatura visual",
+          "Ativos visuais para tráfego pago",
+          "Cobertura de eventos, ensaios e sessões específicas"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://diegomacedo.vercel.app#webpage",
+        "url": "https://diegomacedo.vercel.app",
+        "name": "Diego Macêdo | Primal Branding & Founder-Led Growth no audiovisual",
+        "inLanguage": "pt-BR",
+        "about": { "@id": "https://diegomacedo.vercel.app#organization" },
+        "mainEntity": { "@id": "https://diegomacedo.vercel.app#faq" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://diegomacedo.vercel.app#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O que é o Primal Branding e o Founder-Led Growth no audiovisual com Diego Macêdo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "É a construção de narrativas visuais e ativos com direção autoral e visão de founder para founder em Porto Velho, estruturados para sustentar autoridade e retorno em tráfego pago."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Quais frentes de atendimento existem?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A atuação cobre Founder-Led Growth & Marcas, Eventos, Ensaios & Sessões Específicas e Autoridade, Bastidores & Créditos, com atendimento direto via WhatsApp."
+            }
+          }
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -528,10 +585,10 @@
 
   <main id="topo">
     <!-- Hero principal -->
-    <section class="hero t0" data-tone>
+    <section class="hero t0" data-tone aria-labelledby="hero-dm-heading">
       <div class="w">
         <p class="eyebrow">Primal Branding &amp; Founder-Led Growth no audiovisual</p>
-        <h1>Narrativas visuais com lastro original: construímos o Primal Branding da sua marca — precisão nos detalhes que sustentam autoridade, visão de founder para founder.</h1>
+        <h1 id="hero-dm-heading">Narrativas visuais com lastro original: construímos o Primal Branding da sua marca — precisão nos detalhes que sustentam autoridade, visão de founder para founder.</h1>
         <div class="rule"></div>
         <p class="lede">Resolvemos o núcleo de um posicionamento com rigor técnico e direção autoral em Porto Velho — visão de founder para founder, estruturada para autoridade e retorno em tráfego pago.</p>
         <div class="hero-actions">
@@ -542,12 +599,12 @@
     </section>
 
     <!-- Seção O Lastro Original -->
-    <section id="lastro" class="sec t1" data-tone>
+    <section id="lastro" class="sec t1" data-tone aria-labelledby="lastro-heading">
       <div class="w">
         <p class="eyebrow">O lastro original</p>
         <div class="cols">
           <div>
-            <h2>Cada elemento criativo, cada decisão de cena e cada entrega carrega um lastro original focado no Primal Branding de quem contrata — seja uma marca liderada pelo fundador, um evento ou uma sessão específica.</h2>
+            <h2 id="lastro-heading">Cada elemento criativo, cada decisão de cena e cada entrega carrega um lastro original focado no Primal Branding de quem contrata — seja uma marca liderada pelo fundador, um evento ou uma sessão específica.</h2>
           </div>
           <div>
             <h3>Assinatura</h3>
@@ -560,9 +617,9 @@
     </section>
 
     <!-- Seção Frentes de Atuação -->
-    <section id="frentes" class="sec t1" data-tone>
+    <section id="frentes" class="sec t1" data-tone aria-labelledby="frentes-heading">
       <div class="w">
-        <p class="eyebrow">Frentes de atuação</p>
+        <p class="eyebrow" id="frentes-heading">Frentes de atuação</p>
         <ul class="list">
           <li><a href="https://wa.me/5569993852651" data-wa-frente="marcas" target="_blank" rel="noopener"><span>Founder-Led Growth &amp; Marcas</span><i>&rarr;</i></a></li>
           <li><a href="https://wa.me/5569993852651" data-wa-frente="eventos" target="_blank" rel="noopener"><span>Eventos, Ensaios &amp; Sessões Específicas</span><i>&rarr;</i></a></li>
@@ -598,9 +655,9 @@
     </section>
 
     <!-- Seção Como Funciona na Prática -->
-    <section id="metodo" class="sec t2" data-tone>
+    <section id="metodo" class="sec t2" data-tone aria-labelledby="metodo-heading">
       <div class="w">
-        <p class="eyebrow">Como funciona na prática</p>
+        <p class="eyebrow" id="metodo-heading">Como funciona na prática</p>
         <ol class="steps">
           <li>
             <h3>Alinhar a identidade</h3>
@@ -623,11 +680,11 @@
     </section>
 
     <!-- Seção Atendimento Direto Parametrizado -->
-    <section id="atendimento" class="sec t3" data-tone>
+    <section id="atendimento" class="sec t3" data-tone aria-labelledby="atendimento-heading">
       <div class="w cta-panel">
         <div>
           <p class="eyebrow">Atendimento direto</p>
-          <h2>Selecione sua posição e fale direto no WhatsApp.</h2>
+          <h2 id="atendimento-heading">Selecione sua posição e fale direto no WhatsApp.</h2>
           <div class="rule"></div>
           <p class="lede">Ao clicar na opção correspondente, o WhatsApp abre com a identificação da sua posição, código de referência único (DM-XXXX) e parâmetros de origem para agilizar a qualificação e o agendamento.</p>
         </div>
@@ -727,6 +784,15 @@
         // Mantém configuração padrão em caso de erro de parse
       }
 
+      function readStorage(key) {
+        try { return sessionStorage.getItem(key) || localStorage.getItem(key) || ''; } catch (e) { return ''; }
+      }
+
+      function writeStorage(key, val) {
+        try { sessionStorage.setItem(key, val); } catch (e) {}
+        try { localStorage.setItem(key, val); } catch (e) {}
+      }
+
       // 1. Atualização dinâmica de faixas tonais (Black Ops t0 -> White Ops t3)
       var updateTone = function () {
         var els = [].slice.call(document.querySelectorAll('[data-tone]'));
@@ -762,16 +828,18 @@
         var val = params.get(key);
         if (val) {
           utms[key] = val;
-          try {
-            sessionStorage.setItem('dm_' + key, val);
-          } catch (e) {}
+          writeStorage('dm_' + key, val);
         } else {
-          try {
-            var saved = sessionStorage.getItem('dm_' + key);
-            if (saved) utms[key] = saved;
-          } catch (e) {}
+          var saved = readStorage('dm_' + key);
+          if (saved) utms[key] = saved;
         }
       });
+
+      var sessionRef = readStorage('dm_session_ref');
+      if (!sessionRef) {
+        sessionRef = 'DM-' + Math.random().toString(36).substring(2, 6).toUpperCase();
+        writeStorage('dm_session_ref', sessionRef);
+      }
 
       // 3. Geração de referência única (DM-XXXX) e URL parametrizada para WhatsApp
       var gerarRef = function () {
@@ -798,7 +866,7 @@
         if (utms.pos) origemParts.push('pos:' + utms.pos);
 
         var refCode = gerarRef();
-        var metaLinha = '[Posição: ' + tagPosicao + ' | Ref: ' + refCode + (origemParts.length ? ' | Origem: ' + origemParts.join(' | ') : ' | Origem: direto') + ']';
+        var metaLinha = '[Posição: ' + tagPosicao + ' | Ref: ' + refCode + ' | Sessão: ' + sessionRef + (origemParts.length ? ' | Origem: ' + origemParts.join(' | ') : ' | Origem: direto') + ']';
         var fullText = baseMsg + '\n\n' + metaLinha;
 
         return 'https://wa.me/' + cfg.whatsappNumber + '?text=' + encodeURIComponent(fullText);
@@ -842,15 +910,13 @@
       // 5. Controle do Banner de Consentimento
       var banner = document.getElementById('banner-consent');
       try {
-        if (!localStorage.getItem('dm_consent') && banner) {
+        if (!readStorage('dm_consent') && banner) {
           banner.hidden = false;
         }
       } catch (e) {}
 
       var setConsent = function (val) {
-        try {
-          localStorage.setItem('dm_consent', val);
-        } catch (e) {}
+        writeStorage('dm_consent', val);
         if (banner) {
           banner.hidden = true;
         }
