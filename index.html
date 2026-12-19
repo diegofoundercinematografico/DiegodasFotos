@@ -18,9 +18,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Diego Macêdo | Primal Branding &amp; Founder-Led Growth no audiovisual">
   <meta name="twitter:description" content="Direção autoral, Primal Branding e ativos visuais estruturados para autoridade e retorno em tráfego pago em Porto Velho.">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0A0A0B">
 
-  <!-- Tipografia editorial: Fraunces para títulos e Inter para corpo e interface -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
@@ -29,65 +28,63 @@
     :root {
       --d: 'Fraunces', Georgia, serif;
       --s: 'Inter', system-ui, -apple-system, sans-serif;
-      --bg: #000000;
-      --ink: #f5f5f5;
-      --mut: #a8a8a8;
-      --line: #2c2c2c;
-      --ember: #ff7a45;
-    }
-
-    /* Transição tonal de Black Ops (t0) para White Ops (t3) */
-    .t0 { --bg: #000000; --ink: #f5f5f5; --mut: #a8a8a8; --line: #2c2c2c; --ember: #ff7a45; }
-    .t1 { --bg: #3a3a3a; --ink: #f5f5f5; --mut: #cfcfcf; --line: #555555; --ember: #ffa27a; }
-    .t2 { --bg: #bdbdbd; --ink: #0a0a0a; --mut: #3a3a3a; --line: #8c8c8c; --ember: #8f2f08; }
-    .t3 { --bg: #ffffff; --ink: #0a0a0a; --mut: #555555; --line: #d4d4d4; --ember: #b5481e; }
-
-    header, section, footer {
-      background: var(--bg);
-      color: var(--ink);
-      transition: background 0.4s ease, color 0.4s ease;
+      --bg: #0A0A0B;
+      --surface: #111113;
+      --ink: #F4F4F0;
+      --mut: #A6A6A1;
+      --line: #262629;
+      --gold: #C5A880;
+      --ease: cubic-bezier(0.16, 1, 0.3, 1);
     }
 
     html {
-      background: linear-gradient(#000000 50%, #ffffff 50%);
+      background: var(--bg);
       scroll-behavior: smooth;
       -webkit-text-size-adjust: 100%;
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
+      background: var(--bg);
+      color: var(--ink);
       font: 400 18px/1.7 var(--s);
       padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
       overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
     }
 
-    a {
-      color: inherit;
-    }
+    a { color: inherit; }
 
     :focus-visible {
-      outline: 2px solid var(--ember);
+      outline: 2px solid var(--gold);
       outline-offset: 3px;
     }
 
     ::selection {
-      background: var(--ember);
-      color: #ffffff;
+      background: var(--gold);
+      color: #0A0A0B;
     }
 
     .w {
-      max-width: 1040px;
+      max-width: 1080px;
       margin: 0 auto;
       padding: 0 28px;
     }
 
-    /* Cabeçalho e navegação */
+    header, section, footer {
+      background: var(--bg);
+      color: var(--ink);
+    }
+
     .top {
+      position: sticky;
+      top: 0;
+      z-index: 40;
       border-bottom: 1px solid var(--line);
+      background: rgba(10, 10, 11, 0.9);
+      backdrop-filter: blur(10px);
     }
 
     .bar {
@@ -107,57 +104,53 @@
 
     nav {
       display: flex;
-      gap: 26px;
+      gap: 24px;
       flex-wrap: wrap;
-      font-size: 0.8rem;
-      letter-spacing: 0.14em;
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
       text-transform: uppercase;
     }
 
     nav a {
       text-decoration: none;
       color: var(--mut);
-      transition: color 0.2s ease;
+      transition: color 0.25s var(--ease);
     }
 
-    nav a:hover {
-      color: var(--ink);
-    }
+    nav a:hover { color: var(--ink); }
 
-    /* Hero */
     .hero {
-      padding: clamp(72px, 14vw, 160px) 0 clamp(56px, 9vw, 110px);
+      padding: clamp(80px, 14vw, 168px) 0 clamp(60px, 9vw, 116px);
+      background:
+        radial-gradient(900px 420px at 85% 12%, rgba(197, 168, 128, 0.11), transparent 62%),
+        var(--bg);
     }
 
     .eyebrow {
       font-size: 0.74rem;
       letter-spacing: 0.26em;
       text-transform: uppercase;
-      color: var(--ember);
-      margin: 0 0 28px;
+      color: var(--gold);
+      margin: 0 0 24px;
       font-weight: 500;
     }
 
     h1, h2 {
       font-family: var(--d);
       font-weight: 300;
-      letter-spacing: -0.01em;
+      letter-spacing: -0.015em;
       margin: 0;
     }
 
     h1 {
-      font-size: clamp(2.1rem, 5.6vw, 4.2rem);
-      line-height: 1.1;
-      max-width: 20ch;
-    }
-
-    .hero:has(.lede) h1 {
-      max-width: 22ch;
+      font-size: clamp(2.2rem, 5.6vw, 4.35rem);
+      line-height: 1.07;
+      max-width: 19ch;
     }
 
     h2 {
-      font-size: clamp(1.5rem, 3.2vw, 2.3rem);
-      line-height: 1.25;
+      font-size: clamp(1.55rem, 3.2vw, 2.4rem);
+      line-height: 1.2;
     }
 
     h3 {
@@ -165,64 +158,65 @@
       letter-spacing: 0.2em;
       text-transform: uppercase;
       margin: 0 0 10px;
+      color: var(--gold);
     }
 
     .rule {
-      width: 56px;
-      height: 2px;
-      background: var(--ember);
-      margin: 36px 0;
+      width: 60px;
+      height: 1px;
+      background: var(--gold);
+      margin: 34px 0;
     }
 
     .lede {
       color: var(--mut);
       max-width: 58ch;
-      margin: 0 0 40px;
+      margin: 0 0 36px;
     }
 
-    /* Botões de ação */
     .btn {
       display: inline-flex;
       align-items: center;
       gap: 12px;
-      background: var(--ink);
-      color: var(--bg);
-      border: 0;
-      padding: 18px 32px;
-      font: 500 0.8rem var(--s);
+      background: var(--gold);
+      color: #0A0A0B;
+      border: 1px solid var(--gold);
+      padding: 17px 30px;
+      font: 500 0.78rem var(--s);
       letter-spacing: 0.16em;
       text-transform: uppercase;
       text-decoration: none;
       cursor: pointer;
-      transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+      transition: transform 0.35s var(--ease), background 0.25s var(--ease), color 0.25s var(--ease);
     }
 
     .btn:hover {
-      background: var(--ember);
-      color: #ffffff;
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #0A0A0B;
+      transform: translateY(-1px);
     }
 
     .btn-ghost {
       background: transparent;
       color: var(--ink);
-      border: 1px solid var(--ink);
+      border: 1px solid var(--line);
     }
 
     .btn-ghost:hover {
-      background: var(--ember);
-      border-color: var(--ember);
-      color: #ffffff;
+      border-color: var(--gold);
+      background: rgba(197, 168, 128, 0.1);
+      color: var(--ink);
     }
 
     .hero-actions {
       display: flex;
-      gap: 16px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
-    /* Seções */
     .sec {
-      padding: clamp(56px, 9vw, 110px) 0;
+      padding: clamp(60px, 9vw, 112px) 0;
       border-top: 1px solid var(--line);
     }
 
@@ -232,121 +226,148 @@
       grid-template-columns: 1fr;
     }
 
-    @media (min-width: 800px) {
-      .cols {
-        grid-template-columns: 1.3fr 1fr;
-      }
+    @media (min-width: 820px) {
+      .cols { grid-template-columns: 1.3fr 1fr; }
     }
 
     .cols p {
-      margin: 0 0 26px;
+      margin: 0 0 24px;
       color: var(--mut);
     }
 
-    /* Lista de frentes */
-    .list {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .list a {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-      padding: 26px 0;
-      border-bottom: 1px solid var(--line);
-      text-decoration: none;
-      font: 300 clamp(1.3rem, 3vw, 2rem) var(--d);
-      transition: color 0.2s ease;
-    }
-
-    .list a:hover {
-      color: var(--ember);
-    }
-
-    .list i {
-      font-style: normal;
-      color: var(--ember);
-    }
-
-    .list li:first-child a {
-      border-top: 1px solid var(--line);
-    }
-
-    /* Cards de frentes */
-    .sub-grid {
+    .pillars {
       display: grid;
-      gap: 32px;
+      gap: 16px;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      margin-top: 36px;
+    }
+
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 20px;
+    }
+
+    .pillar span {
+      display: block;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .pillar strong {
+      display: block;
+      font: 400 1.15rem var(--d);
+      margin-bottom: 6px;
+    }
+
+    .pillar p {
+      margin: 0;
+      color: var(--mut);
+      font-size: 0.9rem;
+      line-height: 1.5;
+    }
+
+    .cases-grid {
+      display: grid;
+      gap: 24px;
       grid-template-columns: 1fr;
-      margin-top: 44px;
+      margin-top: 36px;
     }
 
-    @media (min-width: 800px) {
-      .sub-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
+    @media (min-width: 860px) {
+      .cases-grid { grid-template-columns: repeat(3, 1fr); }
     }
 
-    .card {
-      border-top: 1px solid var(--line);
-      padding-top: 24px;
+    .case-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 28px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
+      gap: 20px;
+      transform: translateY(var(--py, 0px));
+      transition: border-color 0.35s var(--ease), transform 0.6s var(--ease);
     }
 
-    .card p {
+    .case-card:hover {
+      border-color: var(--gold);
+      transform: translateY(calc(var(--py, 0px) - 4px)) scale(1.015);
+    }
+
+    .case-meta {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .case-card h3 {
+      font: 400 1.45rem var(--d);
+      letter-spacing: -0.01em;
+      text-transform: none;
+      color: var(--ink);
+      margin: 10px 0 14px;
+    }
+
+    .case-card dl {
+      margin: 0;
+      display: grid;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+
+    .case-card dt {
+      font-size: 0.7rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
       color: var(--mut);
-      font-size: 0.96rem;
-      margin: 0 0 24px;
     }
 
-    .card .btn {
-      padding: 14px 22px;
-      font-size: 0.74rem;
-      align-self: flex-start;
+    .case-card dd {
+      margin: 2px 0 0;
+      color: var(--ink);
     }
 
-    /* Etapas do método */
     .steps {
       list-style: none;
       counter-reset: s;
-      margin: 0;
+      margin: 36px 0 0;
       padding: 0;
       display: grid;
-      gap: 40px;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 32px;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
     }
 
     .steps li {
       counter-increment: s;
-      border-top: 1px solid var(--ink);
-      padding-top: 20px;
+      border-top: 1px solid var(--gold);
+      padding-top: 18px;
     }
 
     .steps li::before {
       content: counter(s, decimal-leading-zero);
       display: block;
       font: 300 1.5rem var(--d);
-      color: var(--ember);
-      margin-bottom: 12px;
+      color: var(--gold);
+      margin-bottom: 10px;
     }
 
     .steps p {
       margin: 0;
       color: var(--mut);
+      font-size: 0.96rem;
     }
 
-    /* Atendimento direto parametrizado */
     .cta-panel {
       display: grid;
       gap: 36px;
       grid-template-columns: 1fr;
     }
 
-    @media (min-width: 800px) {
+    @media (min-width: 820px) {
       .cta-panel {
         grid-template-columns: 1.2fr 1fr;
         align-items: end;
@@ -364,15 +385,18 @@
       align-items: center;
       gap: 16px;
       padding: 20px 24px;
-      border: 1px solid var(--ink);
+      background: var(--surface);
+      border: 1px solid var(--line);
       text-decoration: none;
-      transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+      cursor: pointer;
+      text-align: left;
+      color: var(--ink);
+      transition: border-color 0.25s var(--ease), background 0.25s var(--ease);
     }
 
     .route-btn:hover {
-      background: var(--ember);
-      border-color: var(--ember);
-      color: #ffffff;
+      border-color: var(--gold);
+      background: rgba(197, 168, 128, 0.08);
     }
 
     .route-btn strong {
@@ -380,21 +404,117 @@
       font: 500 0.84rem var(--s);
       letter-spacing: 0.14em;
       text-transform: uppercase;
+      color: var(--gold);
     }
 
     .route-btn span {
       display: block;
-      font-size: 0.9rem;
-      opacity: 0.82;
+      font-size: 0.92rem;
+      color: var(--mut);
       margin-top: 4px;
     }
 
-    .route-btn i {
-      font-style: normal;
-      font-size: 1.3rem;
+    /* Drawer Velvet Rope (Typeform) */
+    .drawer {
+      position: fixed;
+      inset: 0;
+      z-index: 70;
+      display: none;
+      justify-content: flex-end;
+      background: rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(6px);
     }
 
-    /* Rodapé */
+    .drawer.open { display: flex; }
+
+    .drawer-panel {
+      width: min(560px, 100%);
+      height: 100%;
+      background: var(--surface);
+      border-left: 1px solid var(--line);
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      overflow-y: auto;
+    }
+
+    .drawer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 16px;
+    }
+
+    .drawer-close {
+      background: transparent;
+      border: 1px solid var(--line);
+      color: var(--ink);
+      padding: 8px 14px;
+      font-size: 0.75rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+    }
+
+    .progress-bar {
+      height: 2px;
+      background: var(--line);
+      margin-top: 14px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 33%;
+      background: var(--gold);
+      transition: width 0.35s var(--ease);
+    }
+
+    .option-grid {
+      display: grid;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .option-btn {
+      width: 100%;
+      text-align: left;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      padding: 16px 18px;
+      font: 400 0.96rem var(--s);
+      cursor: pointer;
+      transition: border-color 0.2s var(--ease), background 0.2s var(--ease);
+    }
+
+    .option-btn:hover,
+    .option-btn[aria-pressed="true"] {
+      border-color: var(--gold);
+      background: rgba(197, 168, 128, 0.12);
+    }
+
+    .drawer-input {
+      width: 100%;
+      margin-top: 14px;
+      padding: 14px 16px;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font: 400 0.95rem var(--s);
+    }
+
+    .drawer-footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+    }
+
     footer {
       border-top: 1px solid var(--line);
       padding: 36px 0;
@@ -409,7 +529,6 @@
       flex-wrap: wrap;
     }
 
-    /* Modal de privacidade */
     .modal {
       position: fixed;
       inset: 0;
@@ -418,17 +537,15 @@
       align-items: center;
       justify-content: center;
       padding: 20px;
-      z-index: 60;
+      z-index: 80;
     }
 
-    .modal.open {
-      display: flex;
-    }
+    .modal.open { display: flex; }
 
     .modal-box {
-      background: #111111;
-      color: #f5f5f5;
-      border: 1px solid #333333;
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--line);
       max-width: 600px;
       width: 100%;
       padding: 28px;
@@ -436,14 +553,9 @@
       line-height: 1.6;
     }
 
-    .modal-box h3 {
-      color: var(--ember);
-      margin-bottom: 12px;
-    }
-
     .modal-box button {
-      background: #f5f5f5;
-      color: #000000;
+      background: var(--gold);
+      color: #0A0A0B;
       border: 0;
       padding: 12px 22px;
       font: 500 0.78rem var(--s);
@@ -453,25 +565,22 @@
       margin-top: 12px;
     }
 
-    /* Banner de consentimento */
     .consent {
-      border: 1px solid #555555;
+      border: 1px solid var(--line);
       position: fixed;
       left: 16px;
       right: 16px;
       bottom: calc(16px + env(safe-area-inset-bottom));
       max-width: 560px;
-      background: #0a0a0a;
-      color: #f5f5f5;
+      background: var(--surface);
+      color: var(--ink);
       padding: 18px 22px;
       z-index: 50;
       font-size: 0.88rem;
       line-height: 1.5;
     }
 
-    .consent[hidden] {
-      display: none;
-    }
+    .consent[hidden] { display: none; }
 
     .consent div {
       display: flex;
@@ -481,8 +590,8 @@
 
     .consent button {
       padding: 10px 18px;
-      background: #f5f5f5;
-      color: #0a0a0a;
+      background: var(--gold);
+      color: #0A0A0B;
       border: 0;
       font: 500 0.75rem var(--s);
       letter-spacing: 0.12em;
@@ -492,21 +601,16 @@
 
     .consent button.n {
       background: transparent;
-      color: #f5f5f5;
-      border: 1px solid #666666;
+      color: var(--ink);
+      border: 1px solid var(--line);
     }
 
     @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-      * {
-        transition: none !important;
-      }
+      html { scroll-behavior: auto; }
+      * { transition: none !important; transform: none !important; }
     }
   </style>
 
-  <!-- Arquitetura Semântica (SEO + GEO + AEO) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -531,39 +635,7 @@
           "Primal Branding",
           "Founder-Led Growth no audiovisual",
           "Direção autoral e assinatura visual",
-          "Ativos visuais estruturados para tráfego pago",
-          "Cobertura de eventos, ensaios e sessões específicas"
-        ]
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://diegomacedo.vercel.app#webpage",
-        "url": "https://diegomacedo.vercel.app",
-        "name": "Diego Macêdo | Primal Branding & Founder-Led Growth no audiovisual",
-        "inLanguage": "pt-BR",
-        "about": { "@id": "https://diegomacedo.vercel.app#organization" },
-        "mainEntity": { "@id": "https://diegomacedo.vercel.app#faq" }
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://diegomacedo.vercel.app#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "O que é o Primal Branding e o Founder-Led Growth no audiovisual com Diego Macêdo?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "É a construção de narrativas visuais e ativos com direção autoral e visão de founder para founder em Porto Velho, estruturados como base para rodar e escalar tráfego pago."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Quais frentes de atendimento existem?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "A atuação cobre Founder-Led Growth & Marcas, Eventos, Ensaios & Sessões Específicas e Autoridade, Bastidores & Créditos, com atendimento direto via WhatsApp e rastreamento completo para tráfego pago."
-            }
-          }
+          "Ativos visuais estruturados para tráfego pago"
         ]
       }
     ]
@@ -572,176 +644,218 @@
 </head>
 
 <body>
-  <!-- Cabeçalho e navegação principal -->
-  <header class="top t0" data-tone>
+  <header class="top">
     <div class="w bar">
       <a class="brand" href="#topo">Diego Macêdo</a>
       <nav aria-label="Navegação principal">
-        <a href="#lastro">Lastro</a>
-        <a href="#frentes">Frentes</a>
+        <a href="#lastro">Primal Branding</a>
+        <a href="#cases">Proof of Work</a>
         <a href="#metodo">Método</a>
-        <a href="#atendimento">Atendimento</a>
+        <a href="#atendimento">Aplicação</a>
       </nav>
     </div>
   </header>
 
   <main id="topo">
-    <!-- Hero principal -->
-    <section class="hero t0" data-tone aria-labelledby="hero-dm-heading">
+    <section class="hero" aria-labelledby="hero-dm-heading">
       <div class="w">
-        <p class="eyebrow">Primal Branding &amp; Founder-Led Growth no audiovisual · Tráfego Pago</p>
-        <h1 id="hero-dm-heading">Narrativas visuais com lastro original: construímos o Primal Branding da sua marca — precisão nos detalhes que sustentam autoridade, visão de founder para founder.</h1>
+        <p class="eyebrow">Editorial Brutalism · Primal Branding &amp; Founder-Led Growth</p>
+        <h1 id="hero-dm-heading">Transformamos a presença de founders em ativos de equity.</h1>
         <div class="rule"></div>
-        <p class="lede">Estruturamos a casa visual e o núcleo do posicionamento com rigor técnico e direção autoral em Porto Velho — visão de founder para founder, pronta para captar e escalar com tráfego pago.</p>
+        <p class="lede">Direção autoral, leitura de tese e ativos audiovisuais estruturados em Porto Velho para sustentar autoridade, roadshows e aquisição via tráfego pago — sem estética genérica de produtora.</p>
         <div class="hero-actions">
-          <a class="btn" href="#atendimento">Iniciar atendimento no WhatsApp</a>
-          <a class="btn btn-ghost" href="#frentes">Ver frentes de atuação</a>
+          <button type="button" class="btn" data-open-drawer="marcas">Aplicar para Direção de Imagem</button>
+          <a class="btn btn-ghost" href="#cases">Ver estudos de caso</a>
         </div>
       </div>
     </section>
 
-    <!-- Seção O Lastro Original -->
-    <section id="lastro" class="sec t1" data-tone aria-labelledby="lastro-heading">
+    <section id="lastro" class="sec" aria-labelledby="lastro-heading">
       <div class="w">
-        <p class="eyebrow">O lastro original</p>
+        <p class="eyebrow">Arquitetura · 7 Pilares do Primal Branding</p>
         <div class="cols">
           <div>
-            <h2 id="lastro-heading">Cada elemento criativo, cada decisão de cena e cada entrega carrega um lastro original focado no Primal Branding de quem contrata — seja uma marca liderada pelo fundador, um evento ou uma sessão específica.</h2>
+            <h2 id="lastro-heading">Narrativa de liderança não se compra por diária; se extrai do núcleo que sustenta a empresa.</h2>
           </div>
           <div>
-            <h3>Assinatura</h3>
-            <p>Autoria visual, direção de cena e leitura de persona aplicada à imagem com precisão de founder para founder.</p>
-            <h3>Diferencial &amp; Tráfego Pago</h3>
-            <p>Não entrega apenas registro mecânico ou pacote genérico: estrutura a base visual para sustentar retorno em tráfego pago com identidade real e coerência comercial.</p>
+            <h3>Assinatura &amp; Aquisição</h3>
+            <p>Alinhamos a tese do founder antes de ligar a câmera para que cada peça funcione tanto em mesa de conselho quanto na distribuição paga.</p>
           </div>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar"><span>01</span><strong>História de Criação</strong><p>A origem real da tese sem romantização vazia.</p></article>
+          <article class="pillar"><span>02</span><strong>Credo</strong><p>A convicção inegociável que orienta decisões.</p></article>
+          <article class="pillar"><span>03</span><strong>Ícones</strong><p>Símbolos, luz e enquadramento reconhecíveis.</p></article>
+          <article class="pillar"><span>04</span><strong>Rituais</strong><p>Cadência pública e bastidores que criam lastro.</p></article>
+          <article class="pillar"><span>05</span><strong>Léxico</strong><p>Vocabulário próprio de categoria.</p></article>
+          <article class="pillar"><span>06</span><strong>Não-Crentes</strong><p>Recorte que filtra curiosos e atrai pares.</p></article>
+          <article class="pillar"><span>07</span><strong>Líder</strong><p>Presença executiva com autoridade verificável.</p></article>
         </div>
       </div>
     </section>
 
-    <!-- Seção Frentes de Atuação -->
-    <section id="frentes" class="sec t1" data-tone aria-labelledby="frentes-heading">
+    <section id="cases" class="sec" aria-labelledby="cases-heading">
       <div class="w">
-        <p class="eyebrow" id="frentes-heading">Frentes de atuação</p>
-        <ul class="list">
-          <li><a href="https://wa.me/5569993852651" data-wa-frente="marcas" target="_blank" rel="noopener"><span>Founder-Led Growth &amp; Marcas</span><i>&rarr;</i></a></li>
-          <li><a href="https://wa.me/5569993852651" data-wa-frente="eventos" target="_blank" rel="noopener"><span>Eventos, Ensaios &amp; Sessões Específicas</span><i>&rarr;</i></a></li>
-          <li><a href="https://wa.me/5569993852651" data-wa-frente="portfolio" target="_blank" rel="noopener"><span>Autoridade, Bastidores &amp; Créditos</span><i>&rarr;</i></a></li>
-        </ul>
+        <p class="eyebrow">Proof of Work</p>
+        <h2 id="cases-heading">Estudos de caso estruturados por impacto de negócio.</h2>
 
-        <div class="sub-grid">
-          <div class="card">
+        <div class="cases-grid">
+          <article class="case-card" data-parallax="0.03">
             <div>
-              <h3>Founder-Led Growth &amp; Marcas</h3>
-              <p>Posicionamento visual para empresários e empresas que precisam elevar autoridade comercial e estruturar ativos prontos para escalar com tráfego pago.</p>
+              <span class="case-meta">Founder-Led Growth · Tese</span>
+              <h3>Reposicionamento de CEO em Scale-up</h3>
+              <dl>
+                <div><dt>Desafio</dt><dd>Discurso técnico fragmentado que não traduzia margem nem governança.</dd></div>
+                <div><dt>Direção</dt><dd>Série documental em chiaroscuro com cortes modulares para LinkedIn e Paid.</dd></div>
+                <div><dt>Impacto</dt><dd>Base usada em conversas de expansão e qualificação de inbound executivo.</dd></div>
+              </dl>
             </div>
-            <a class="btn" href="https://wa.me/5569993852651" data-wa-frente="marcas" target="_blank" rel="noopener">Falar sobre marca &rarr;</a>
-          </div>
+            <button type="button" class="btn btn-ghost" data-open-drawer="marcas">Aplicar para tese similar &rarr;</button>
+          </article>
 
-          <div class="card">
+          <article class="case-card" data-parallax="-0.025">
             <div>
-              <h3>Eventos, Ensaios &amp; Sessões Específicas</h3>
-              <p>Cobertura de eventos, ensaios e sessões pontuais com direção autoral, leitura de atmosfera e acabamento cinematográfico sob medida.</p>
+              <span class="case-meta">Roadshow · Capital</span>
+              <h3>Filme-Manifesto para Rodada &amp; M&amp;A</h3>
+              <dl>
+                <div><dt>Desafio</dt><dd>Comprimir 6 anos de operação em uma abertura de alta densidade.</dd></div>
+                <div><dt>Direção</dt><dd>Ritmo editorial seco, foco em bastidores reais e síntese de números.</dd></div>
+                <div><dt>Impacto</dt><dd>Abertura de deck com retenção superior em reuniões com investidores.</dd></div>
+              </dl>
             </div>
-            <a class="btn" href="https://wa.me/5569993852651" data-wa-frente="eventos" target="_blank" rel="noopener">Falar sobre evento &rarr;</a>
-          </div>
+            <button type="button" class="btn btn-ghost" data-open-drawer="eventos">Iniciar diagnóstico &rarr;</button>
+          </article>
 
-          <div class="card">
+          <article class="case-card" data-parallax="0.02">
             <div>
-              <h3>Autoridade, Bastidores &amp; Créditos</h3>
-              <p>Atuação em Porto Velho com rigor técnico, bastidores reais de direção e lastro visual para quem exige consistência de ponta a ponta.</p>
+              <span class="case-meta">Autoridade · Tráfego Pago</span>
+              <h3>Ecossistema de Cortes com Rastreio</h3>
+              <dl>
+                <div><dt>Desafio</dt><dd>Criativos de alta frequência perdendo autoridade ao entrar em mídia paga.</dd></div>
+                <div><dt>Direção</dt><dd>Matriz de peças curtas vinculadas a UTMs, origem e código de sessão.</dd></div>
+                <div><dt>Impacto</dt><dd>Maior aderência de decisores no WhatsApp sem inflar CPL com curiosos.</dd></div>
+              </dl>
             </div>
-            <a class="btn" href="https://wa.me/5569993852651" data-wa-frente="portfolio" target="_blank" rel="noopener">Ver portfólio &rarr;</a>
-          </div>
+            <button type="button" class="btn btn-ghost" data-open-drawer="produtor">Alinhar escopo &rarr;</button>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Seção Como Funciona na Prática -->
-    <section id="metodo" class="sec t2" data-tone aria-labelledby="metodo-heading">
+    <section id="metodo" class="sec" aria-labelledby="metodo-heading">
       <div class="w">
-        <p class="eyebrow" id="metodo-heading">Como funciona na prática</p>
+        <p class="eyebrow">Execução</p>
+        <h2 id="metodo-heading">Como funciona na prática.</h2>
         <ol class="steps">
-          <li>
-            <h3>Alinhar a identidade</h3>
-            <p>Leitura estratégica da pessoa, da marca ou do momento antes de posicionar a câmera e estruturar a aquisição.</p>
-          </li>
-          <li>
-            <h3>Dirigir a cena</h3>
-            <p>Cada enquadramento e decisão visual nasce do seu Primal Branding, nunca de fórmulas prontas.</p>
-          </li>
-          <li>
-            <h3>Produzir com lastro</h3>
-            <p>Execução técnica com assinatura cinematográfica, rigor nos detalhes e coerência comercial.</p>
-          </li>
-          <li>
-            <h3>Entregar e medir</h3>
-            <p>Ativos estruturados para tráfego pago com origem, UTMs, fbclid, gclid e pos rastreados desde o primeiro clique.</p>
-          </li>
+          <li><h3>Extrair o núcleo</h3><p>Mapeamento de tese, objeções de mercado e recorte de audiência antes do set.</p></li>
+          <li><h3>Dirigir com peso</h3><p>Luz, enquadramento e ritmo pensados para credibilidade executiva.</p></li>
+          <li><h3>Estruturar para escala</h3><p>Peças-mãe e desdobramentos prontos para distribuição orgânica e paga.</p></li>
+          <li><h3>Atribuir origem</h3><p>Rastreamento de UTMs, fbclid, gclid, pos e referência DM-XXXX no WhatsApp.</p></li>
         </ol>
       </div>
     </section>
 
-    <!-- Seção Atendimento Direto Parametrizado -->
-    <section id="atendimento" class="sec t3" data-tone aria-labelledby="atendimento-heading">
+    <section id="atendimento" class="sec" aria-labelledby="atendimento-heading">
       <div class="w cta-panel">
         <div>
-          <p class="eyebrow">Atendimento direto</p>
-          <h2 id="atendimento-heading">Selecione sua posição e fale direto no WhatsApp.</h2>
+          <p class="eyebrow">Velvet Rope · Triagem Seletiva</p>
+          <h2 id="atendimento-heading">Selecione a frente para abrir o diagnóstico guiado.</h2>
           <div class="rule"></div>
-          <p class="lede">Ao clicar na opção correspondente, o WhatsApp abre com a identificação da sua posição, código de referência único (DM-XXXX) e parâmetros de origem para agilizar a qualificação e o agendamento.</p>
+          <p class="lede">O funil em drawer qualifica estágio, objetivo do ativo e janela de 30 dias antes de disparar o resumo no WhatsApp.</p>
         </div>
 
         <div class="route-buttons">
-          <a class="route-btn" href="https://wa.me/5569993852651" data-wa-frente="marcas" target="_blank" rel="noopener">
-            <div>
-              <strong>Sou Founder / Empresa</strong>
-              <span>Posicionamento de marca, liderança e ativos para tráfego pago</span>
-            </div>
-            <i>&rarr;</i>
-          </a>
-
-          <a class="route-btn" href="https://wa.me/5569993852651" data-wa-frente="eventos" target="_blank" rel="noopener">
-            <div>
-              <strong>Evento / Ensaio / Sessão</strong>
-              <span>Direção autoral, data específica ou produção sob medida</span>
-            </div>
-            <i>&rarr;</i>
-          </a>
-
-          <a class="route-btn" href="https://wa.me/5569993852651" data-wa-frente="produtor" target="_blank" rel="noopener">
-            <div>
-              <strong>Produtor / Parceiro Comercial</strong>
-              <span>Demanda recorrente, projeto especial ou alinhamento de escopo</span>
-            </div>
-            <i>&rarr;</i>
-          </a>
+          <button type="button" class="route-btn" data-open-drawer="marcas">
+            <div><strong>Sou Founder / Empresa</strong><span>Posicionamento de liderança, autoridade e ativos para tráfego pago</span></div>
+            <span>&rarr;</span>
+          </button>
+          <button type="button" class="route-btn" data-open-drawer="eventos">
+            <div><strong>Roadshow / Sessão Executiva</strong><span>Direção autoral para encontros, lançamentos ou gravação pontual</span></div>
+            <span>&rarr;</span>
+          </button>
+          <button type="button" class="route-btn" data-open-drawer="produtor">
+            <div><strong>Parceiro / Operação</strong><span>Demanda recorrente, escopo conjunto ou alinhamento comercial</span></div>
+            <span>&rarr;</span>
+          </button>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Rodapé -->
-  <footer class="bot t3" data-tone>
+  <footer>
     <div class="w foot">
       <span>&copy; <span id="ano-corrente">2026</span> Diego Macêdo · Porto Velho, Rondônia</span>
       <span>
-        <a href="https://wa.me/5569993852651" data-wa-frente="geral" target="_blank" rel="noopener">WhatsApp (69) 99385-2651</a>
+        <button type="button" data-open-drawer="geral" style="background:none;border:0;color:inherit;text-decoration:underline;cursor:pointer;padding:0;font:inherit;">WhatsApp (69) 99385-2651</button>
         · <a href="#privacidade" id="abrir-privacidade-foot">Privacidade</a>
       </span>
     </div>
   </footer>
 
-  <!-- Modal de Privacidade -->
+  <!-- Drawer Interativo Estilo Typeform -->
+  <aside class="drawer" id="drawer-velvet" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+    <div class="drawer-panel">
+      <div>
+        <div class="drawer-top">
+          <div>
+            <div class="eyebrow" style="margin:0 0 4px;">Aplicação · Velvet Rope</div>
+            <strong id="drawer-title" style="font:400 1.25rem var(--d);">Diagnóstico de Narrativa</strong>
+          </div>
+          <button type="button" class="drawer-close" id="fechar-drawer">Fechar</button>
+        </div>
+        <div class="progress-bar"><div class="progress-fill" id="drawer-progress"></div></div>
+
+        <div id="step-1" style="margin-top:24px;">
+          <p class="eyebrow" style="margin-bottom:8px;">01 / 03 · Estágio da operação</p>
+          <h3 style="font:400 1.5rem var(--d);text-transform:none;letter-spacing:0;color:var(--ink);">Qual o momento atual do negócio?</h3>
+          <div class="option-grid" data-group="estagio">
+            <button type="button" class="option-btn" data-val="Pré-Series A / Tese">Pré-Series A / Tese</button>
+            <button type="button" class="option-btn" data-val="Scale-up / Expansão">Scale-up / Expansão</button>
+            <button type="button" class="option-btn" data-val="M&A / Exit / Roadshow">M&amp;A / Exit / Roadshow</button>
+            <button type="button" class="option-btn" data-val="Conselho / Family Office">Conselho / Family Office</button>
+          </div>
+        </div>
+
+        <div id="step-2" style="margin-top:24px;display:none;">
+          <p class="eyebrow" style="margin-bottom:8px;">02 / 03 · Objetivo do ativo</p>
+          <h3 style="font:400 1.5rem var(--d);text-transform:none;letter-spacing:0;color:var(--ink);">O que precisa ser destravado?</h3>
+          <div class="option-grid" data-group="objetivo">
+            <button type="button" class="option-btn" data-val="Captação / Investidores">Captação / Investidores</button>
+            <button type="button" class="option-btn" data-val="Autoridade para Tráfego Pago">Autoridade para Tráfego Pago</button>
+            <button type="button" class="option-btn" data-val="Atração de C-Level & Talentos">Atração de C-Level &amp; Talentos</button>
+            <button type="button" class="option-btn" data-val="Registro / Bastidor Autoral">Registro / Bastidor Autoral</button>
+          </div>
+        </div>
+
+        <div id="step-3" style="margin-top:24px;display:none;">
+          <p class="eyebrow" style="margin-bottom:8px;">03 / 03 · Janela &amp; identificação</p>
+          <h3 style="font:400 1.5rem var(--d);text-transform:none;letter-spacing:0;color:var(--ink);">Disponibilidade nos próximos 30 dias</h3>
+          <div class="option-grid" data-group="janela">
+            <button type="button" class="option-btn" data-val="Imediata (próximos 15 dias)">Imediata (próximos 15 dias)</button>
+            <button type="button" class="option-btn" data-val="Em até 30 dias">Em até 30 dias</button>
+            <button type="button" class="option-btn" data-val="Mapeamento de tese">Mapeamento de tese</button>
+          </div>
+          <input type="text" id="drawer-nome" class="drawer-input" placeholder="Seu nome e empresa (opcional)">
+        </div>
+      </div>
+
+      <div class="drawer-footer">
+        <button type="button" class="btn btn-ghost" id="drawer-prev" style="padding:13px 20px;">Voltar</button>
+        <button type="button" class="btn" id="drawer-next" style="padding:13px 22px;">Próximo</button>
+      </div>
+    </div>
+  </aside>
+
   <div class="modal" id="modal-privacidade" role="dialog" aria-modal="true" aria-labelledby="titulo-privacidade">
     <div class="modal-box">
       <h3 id="titulo-privacidade">Política de Privacidade &amp; Rastreamento</h3>
-      <p>Utilizamos parâmetros técnicos de URL (UTMs, fbclid, gclid, pos e posição selecionada) exclusivamente para reconhecer a origem do contato e iniciar o atendimento no WhatsApp com contexto preciso.</p>
+      <p>Utilizamos parâmetros técnicos de URL (UTMs, fbclid, gclid, pos e frente selecionada) exclusivamente para reconhecer a origem do contato e iniciar o atendimento no WhatsApp com contexto preciso.</p>
       <p>Nenhuma informação é vendida ou compartilhada com terceiros fora da operação de atendimento da Diego Macêdo &amp; Synaptica.</p>
       <button type="button" id="fechar-privacidade">Fechar</button>
     </div>
   </div>
 
-  <!-- Banner de Consentimento -->
   <div class="consent" id="banner-consent" hidden>
     <span>Usamos parâmetros técnicos de origem (UTMs e identificadores de campanha) para identificar de qual frente e anúncio você chegou ao atendimento.</span>
     <div>
@@ -750,21 +864,14 @@
     </div>
   </div>
 
-  <!-- Configuração base -->
   <script id="cfg" type="application/json">
   {
     "whatsappNumber": "5569993852651",
-    "tracking": {
-      "ga4": "",
-      "metaPixel": "",
-      "gtm": ""
-    },
     "mensagensPorFrente": {
-      "marcas": "Olá Diego, vim pelo site. Sou Founder / Empresa e quero estruturar o Primal Branding e a base visual para tráfego pago.",
-      "eventos": "Olá Diego, vim pelo site. Quero alinhar disponibilidade e proposta para um Evento / Ensaio / Sessão específica.",
-      "produtor": "Olá Diego, vim pelo site. Sou Produtor / Parceiro Comercial e quero conversar sobre um projeto audiovisual.",
-      "portfolio": "Olá Diego, vim pelo site e quero conhecer mais sobre sua autoridade, bastidores e produções.",
-      "geral": "Olá Diego, vim pelo site e quero conversar sobre um projeto audiovisual e tráfego pago."
+      "marcas": "Olá Diego, apliquei pelo site para Direção de Imagem (Founder / Empresa).",
+      "eventos": "Olá Diego, apliquei pelo site para Roadshow / Sessão Executiva.",
+      "produtor": "Olá Diego, apliquei pelo site para alinhamento de Parceria / Operação.",
+      "geral": "Olá Diego, apliquei pelo site para diagnóstico de narrativa e tráfego pago."
     }
   }
   </script>
@@ -772,65 +879,25 @@
   <script>
     (function () {
       var anoEl = document.getElementById('ano-corrente');
-      if (anoEl) {
-        anoEl.textContent = String(new Date().getFullYear());
-      }
+      if (anoEl) anoEl.textContent = String(new Date().getFullYear());
 
-      // Carrega configuração JSON com fallback seguro
-      var cfg = {
-        whatsappNumber: '5569993852651',
-        mensagensPorFrente: {}
-      };
-
+      var cfg = { whatsappNumber: '5569993852651', mensagensPorFrente: {} };
       try {
         var cfgEl = document.getElementById('cfg');
-        if (cfgEl && cfgEl.textContent) {
-          cfg = JSON.parse(cfgEl.textContent);
-        }
-      } catch (err) {
-        // Mantém configuração padrão em caso de erro de parse
-      }
+        if (cfgEl && cfgEl.textContent) cfg = JSON.parse(cfgEl.textContent);
+      } catch (e) {}
 
       function readStorage(key) {
         try { return sessionStorage.getItem(key) || localStorage.getItem(key) || ''; } catch (e) { return ''; }
       }
-
       function writeStorage(key, val) {
         try { sessionStorage.setItem(key, val); } catch (e) {}
         try { localStorage.setItem(key, val); } catch (e) {}
       }
 
-      // 1. Atualização dinâmica de faixas tonais (Black Ops t0 -> White Ops t3)
-      var updateTone = function () {
-        var els = [].slice.call(document.querySelectorAll('[data-tone]'));
-        var H = Math.max(document.documentElement.scrollHeight, 1);
-
-        els.forEach(function (el, i) {
-          var r = el.getBoundingClientRect();
-          var centerRatio = (r.top + window.scrollY + r.height / 2) / H;
-          var k = Math.min(3, Math.max(0, Math.floor(centerRatio * 4)));
-
-          if (i === 0) k = 0;
-          if (i === els.length - 1) k = 3;
-
-          var cleaned = el.className.replace(/\bt[0-3]\b/g, '').replace(/\s+/g, ' ').trim();
-          el.className = cleaned + ' t' + k;
-        });
-      };
-
-      updateTone();
-      window.addEventListener('load', updateTone);
-      window.addEventListener('resize', updateTone);
-      window.addEventListener('scroll', updateTone, { passive: true });
-      if (document.fonts && document.fonts.ready) {
-        document.fonts.ready.then(updateTone);
-      }
-
-      // 2. Captura e persistência de parâmetros UTM, origem e posição
       var params = new URLSearchParams(window.location.search);
       var trackingKeys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'gclid', 'pos'];
       var utms = {};
-
       trackingKeys.forEach(function (key) {
         var val = params.get(key);
         if (val && val.trim() !== '') {
@@ -846,117 +913,113 @@
       if (!sessionRef) {
         sessionRef = 'DM-' + Math.random().toString(36).substring(2, 6).toUpperCase();
         writeStorage('dm_session_ref', sessionRef);
-      } else {
-        writeStorage('dm_session_ref', sessionRef);
       }
 
-      // 3. Geração de referência única (DM-XXXX) e URL parametrizada para WhatsApp
-      var gerarRef = function () {
-        return 'DM-' + Math.random().toString(36).substring(2, 6).toUpperCase();
-      };
-
-      var buildWhatsAppUrl = function (frente) {
-        var mensagens = cfg.mensagensPorFrente || {};
-        var baseMsg = mensagens[frente] || mensagens.geral || 'Olá Diego, vim pelo site.';
-
-        var tagPosicao = ({
-          marcas: 'Sou Founder / Empresa',
-          eventos: 'Evento / Ensaio / Sessão',
-          produtor: 'Produtor / Parceiro Comercial',
-          portfolio: 'Autoridade / Portfólio',
-          geral: 'Atendimento Geral'
-        })[frente] || String(frente);
-
-        var origemParts = [];
-        trackingKeys.forEach(function (key) {
-          if (utms[key]) {
-            origemParts.push(key + ':' + utms[key]);
-          }
+      // Parallax sutil nos estudos de caso
+      var cards = [].slice.call(document.querySelectorAll('[data-parallax]'));
+      function updateParallax() {
+        if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        var vh = window.innerHeight || 1;
+        cards.forEach(function (card) {
+          var speed = parseFloat(card.getAttribute('data-parallax')) || 0;
+          var rect = card.getBoundingClientRect();
+          var offset = (rect.top + rect.height / 2 - vh / 2) * speed * -1;
+          card.style.setProperty('--py', offset.toFixed(1) + 'px');
         });
+      }
+      window.addEventListener('scroll', updateParallax, { passive: true });
+      window.addEventListener('resize', updateParallax);
+      updateParallax();
 
-        var refCode = gerarRef();
-        var metaLinha = '[Posição: ' + tagPosicao + ' | Ref: ' + refCode + ' | Sessão: ' + sessionRef + (origemParts.length ? ' | Origem: ' + origemParts.join(' | ') : ' | Origem: direto') + ']';
-        var fullText = baseMsg + '\n\n' + metaLinha;
+      // Drawer Velvet Rope (Typeform)
+      var drawer = document.getElementById('drawer-velvet');
+      var step = 1;
+      var state = { frente: 'marcas', estagio: 'Scale-up / Expansão', objetivo: 'Autoridade para Tráfego Pago', janela: 'Em até 30 dias' };
+
+      function syncDrawer() {
+        document.getElementById('step-1').style.display = step === 1 ? 'block' : 'none';
+        document.getElementById('step-2').style.display = step === 2 ? 'block' : 'none';
+        document.getElementById('step-3').style.display = step === 3 ? 'block' : 'none';
+        document.getElementById('drawer-progress').style.width = (step * 33.33) + '%';
+        document.getElementById('drawer-prev').style.visibility = step === 1 ? 'hidden' : 'visible';
+        document.getElementById('drawer-next').textContent = step === 3 ? 'Enviar no WhatsApp' : 'Próximo';
+      }
+
+      document.querySelectorAll('[data-open-drawer]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.frente = btn.getAttribute('data-open-drawer') || 'geral';
+          step = 1;
+          syncDrawer();
+          drawer.classList.add('open');
+        });
+      });
+
+      document.getElementById('fechar-drawer').addEventListener('click', function () { drawer.classList.remove('open'); });
+      drawer.addEventListener('click', function (e) { if (e.target === drawer) drawer.classList.remove('open'); });
+
+      document.querySelectorAll('.option-grid').forEach(function (grid) {
+        var group = grid.getAttribute('data-group');
+        grid.querySelectorAll('.option-btn').forEach(function (opt) {
+          opt.addEventListener('click', function () {
+            grid.querySelectorAll('.option-btn').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+            opt.setAttribute('aria-pressed', 'true');
+            state[group] = opt.getAttribute('data-val');
+          });
+        });
+      });
+
+      document.getElementById('drawer-prev').addEventListener('click', function () {
+        if (step > 1) { step -= 1; syncDrawer(); }
+      });
+
+      document.getElementById('drawer-next').addEventListener('click', function () {
+        if (step < 3) { step += 1; syncDrawer(); return; }
+
+        var nome = (document.getElementById('drawer-nome').value || '').trim();
+        var refCode = 'DM-' + Math.random().toString(36).substring(2, 6).toUpperCase();
+        var origemParts = trackingKeys.map(function (k) { return utms[k] ? k + ':' + utms[k] : ''; }).filter(Boolean);
+        var baseMsg = (cfg.mensagensPorFrente && cfg.mensagensPorFrente[state.frente]) || 'Olá Diego, apliquei pelo site.';
+        var meta = [
+          'Frente: ' + state.frente,
+          'Estágio: ' + state.estagio,
+          'Objetivo: ' + state.objetivo,
+          'Janela: ' + state.janela,
+          nome ? 'Contato: ' + nome : '',
+          'Ref: ' + refCode,
+          'Sessão: ' + sessionRef,
+          'Origem: ' + (origemParts.length ? origemParts.join(' | ') : 'direto')
+        ].filter(Boolean).join(' | ');
 
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({
           event: 'diego_macedo_lead_whatsapp',
           project: 'diego.macedo',
-          lead_frente: frente,
-          lead_posicao: tagPosicao,
+          lead_frente: state.frente,
+          lead_estagio: state.estagio,
+          lead_objetivo: state.objetivo,
           ref_code: refCode,
-          session_ref: sessionRef,
-          utm_source: utms.utm_source || 'direto',
-          utm_campaign: utms.utm_campaign || 'sem_campanha'
+          session_ref: sessionRef
         });
 
-        return 'https://wa.me/' + cfg.whatsappNumber + '?text=' + encodeURIComponent(fullText);
-      };
-
-      document.querySelectorAll('[data-wa-frente]').forEach(function (btn) {
-        var frente = btn.getAttribute('data-wa-frente') || 'geral';
-        btn.setAttribute('href', buildWhatsAppUrl(frente));
-
-        btn.addEventListener('click', function () {
-          btn.setAttribute('href', buildWhatsAppUrl(frente));
-        });
+        var url = 'https://wa.me/' + cfg.whatsappNumber + '?text=' + encodeURIComponent(baseMsg + '\n\n[' + meta + ']');
+        window.open(url, '_blank', 'noopener,noreferrer');
       });
 
-      // 4. Controle do Modal de Privacidade
+      // Modal privacidade & consentimento
       var modal = document.getElementById('modal-privacidade');
       var abrirFoot = document.getElementById('abrir-privacidade-foot');
       var fecharModal = document.getElementById('fechar-privacidade');
+      if (abrirFoot && modal) abrirFoot.addEventListener('click', function (e) { e.preventDefault(); modal.classList.add('open'); });
+      if (fecharModal && modal) fecharModal.addEventListener('click', function () { modal.classList.remove('open'); });
+      if (modal) modal.addEventListener('click', function (e) { if (e.target === modal) modal.classList.remove('open'); });
 
-      if (abrirFoot && modal) {
-        abrirFoot.addEventListener('click', function (e) {
-          e.preventDefault();
-          modal.classList.add('open');
-        });
-      }
-
-      if (fecharModal && modal) {
-        fecharModal.addEventListener('click', function () {
-          modal.classList.remove('open');
-        });
-      }
-
-      if (modal) {
-        modal.addEventListener('click', function (e) {
-          if (e.target === modal) {
-            modal.classList.remove('open');
-          }
-        });
-      }
-
-      // 5. Controle do Banner de Consentimento
       var banner = document.getElementById('banner-consent');
-      try {
-        if (!readStorage('dm_consent') && banner) {
-          banner.hidden = false;
-        }
-      } catch (e) {}
-
-      var setConsent = function (val) {
-        writeStorage('dm_consent', val);
-        if (banner) {
-          banner.hidden = true;
-        }
-      };
-
+      if (!readStorage('dm_consent') && banner) banner.hidden = false;
+      function setConsent(val) { writeStorage('dm_consent', val); if (banner) banner.hidden = true; }
       var btnAceitar = document.getElementById('aceitar-consent');
       var btnRecusar = document.getElementById('recusar-consent');
-
-      if (btnAceitar) {
-        btnAceitar.addEventListener('click', function () {
-          setConsent('full');
-        });
-      }
-
-      if (btnRecusar) {
-        btnRecusar.addEventListener('click', function () {
-          setConsent('essential');
-        });
-      }
+      if (btnAceitar) btnAceitar.addEventListener('click', function () { setConsent('full'); });
+      if (btnRecusar) btnRecusar.addEventListener('click', function () { setConsent('essential'); });
     })();
   </script>
 </body>
